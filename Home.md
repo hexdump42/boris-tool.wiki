@@ -3,7 +3,7 @@
 Welcome to the development portal for the Boris-Tool.
 
 ## Menu
-[Install Help](../Install-Help) - how to install Boris on various systems.
+[Install Help](Install-Help) - how to install Boris on various systems.
 
 ## Other Monitoring Info
-[Other Monitoring Tools](../Other%20Monitoring-Tools) - other monitoring software.
+[Other Monitoring Tools](Other-Monitoring-Tools) - other monitoring software.
