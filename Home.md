@@ -1,6 +1,6 @@
 # BORIS - The intelligent monitoring tool
 
-The BORIS Tool is a system monitoring, security and performance analysis agent developed entirely in Python. Its key features are portability, powerful configuration and ease of expansion.
+The BORIS Tool is a system monitoring, security and performance analysis agent developed entirely in Python. Its key features are portability, powerful configuration and ease of expansion. BORIS is a fork of Chris Miles excellent [eddie-tool] (http://eddie-tool.psychofx.com/) modified to work with Python 3.4+ and Python 2.7.
 
 ## What is it really?
 
